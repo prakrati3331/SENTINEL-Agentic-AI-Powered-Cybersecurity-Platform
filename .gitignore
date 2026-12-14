@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Env / secrets
+.env
+
+# DB
+*.db
+
+# Node
+node_modules/
+dist/
+
+# Runtime data
+backend/data/

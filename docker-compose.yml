@@ -1,0 +1,28 @@
+services:
+  backend:
+    build: ./backend
+    ports:
+      - "8000:8000"
+    environment:
+      OPENROUTER_API_KEY: ${OPENROUTER_API_KEY:-}
+      OPENROUTER_MODEL: ${OPENROUTER_MODEL:-google/gemma-4-31b-it:free}
+      DATABASE_URL: sqlite:////data/sentinel.db
+      ALERT_WEBHOOK_URL: ${ALERT_WEBHOOK_URL:-}
+      ALERT_MIN_RISK: ${ALERT_MIN_RISK:-70}
+      AUTH_SECRET: ${AUTH_SECRET:-sentinel-dev-secret-change-me}
+    volumes:
+      - sentinel-data:/data
+      - chroma-data:/app/data/chroma
+    restart: unless-stopped
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "8080:80"
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+volumes:
+  sentinel-data:
+  chroma-data:
