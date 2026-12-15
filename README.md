@@ -93,7 +93,7 @@ flowchart TD
 
 ---
 
-## 🌐 Experience SENTINEL Live
+
 
 Step into an intelligent Security Operations Center where specialized AI agents collaborate to investigate suspicious activities, correlate security events, assess threats, and recommend explainable incident response actions.
 
