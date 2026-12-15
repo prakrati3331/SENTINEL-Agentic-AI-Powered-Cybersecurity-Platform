@@ -57,7 +57,24 @@ flowchart TD
     RISK -.->|critical| ALERT
     Orchestration --> UI
 ```
+---
 
+<div align="center">
+
+# 🚀 SENTINEL — Live Deployment
+
+### Experience the Agentic AI-Powered Cybersecurity Incident Response Platform
+
+[![Live Demo](https://img.shields.io/badge/🚀_Live_Demo-Visit_SENTINEL-brightgreen?style=for-the-badge)](https://sentinel-dfdd.onrender.com/)
+
+
+</div>
+
+> **Note:** SENTINEL is hosted on Render. If the application is inactive, the initial loading may take a few moments while the server starts.
+
+---
+
+---
 ### Investigation sequence
 
 ```mermaid
