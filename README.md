@@ -101,16 +101,6 @@ Step into an intelligent Security Operations Center where specialized AI agents 
 <tr>
 <td align="center">
 
-### 🚀 LIVE PLATFORM
-
-**[LAUNCH SENTINEL →](https://sentinel-dfdd.onrender.com/)**
-
-Explore the deployed application and experience the platform.
-
-</td>
-</tr>
-</table>
-
 > **Deployment Notice:** Hosted on Render. The application may take a few moments to initialize after a period of inactivity.
 
 ---
