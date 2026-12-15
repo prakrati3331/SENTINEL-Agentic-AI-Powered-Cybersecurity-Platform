@@ -58,19 +58,63 @@ flowchart TD
     Orchestration --> UI
 ```
 
+
 <div align="center">
 
-# 🚀 SENTINEL — Live Deployment
+# 🛡️ SENTINEL
 
-### Experience the Agentic AI-Powered Cybersecurity Incident Response Platform
+### Autonomous AI-Powered Cybersecurity Incident Response Platform
 
-[![Live Demo](https://img.shields.io/badge/🚀_Live_Demo-Visit_SENTINEL-brightgreen?style=for-the-badge)](https://sentinel-dfdd.onrender.com/)
+**From Threat Detection to Intelligent Response — Powered by Agentic AI.**
 
+<br/>
 
+<a href="https://sentinel-dfdd.onrender.com/">
+  <img src="https://img.shields.io/badge/🚀_EXPLORE_LIVE_PLATFORM-00C853?style=for-the-badge&logo=render&logoColor=white" alt="Live Demo"/>
+</a>
+
+<br/><br/>
+
+<a href="https://sentinel-dfdd.onrender.com/">
+  <img src="https://img.shields.io/badge/🌐_LIVE_APPLICATION-Visit_SENTINEL-0A66C2?style=for-the-badge" alt="Visit SENTINEL"/>
+</a>
+
+<br/>
+
+**Experience Intelligent Security Operations in Action**
+
+<br/>
+
+[![Powered by LangGraph](https://img.shields.io/badge/Powered%20by-LangGraph-blueviolet?style=flat-square)](https://www.langchain.com/langgraph)
+[![AI Powered](https://img.shields.io/badge/AI-Agentic%20AI-00C853?style=flat-square)](https://openrouter.ai/)
+[![Deployment](https://img.shields.io/badge/Deployment-Render-7B61FF?style=flat-square&logo=render)](https://render.com/)
 
 </div>
 
-> **Note:** SENTINEL is hosted on Render. If the application is inactive, the initial loading may take a few moments while the server starts.
+---
+
+## 🌐 Experience SENTINEL Live
+
+Step into an intelligent Security Operations Center where specialized AI agents collaborate to investigate suspicious activities, correlate security events, assess threats, and recommend explainable incident response actions.
+
+<table align="center">
+<tr>
+<td align="center">
+
+### 🚀 LIVE PLATFORM
+
+**[LAUNCH SENTINEL →](https://sentinel-dfdd.onrender.com/)**
+
+Explore the deployed application and experience the platform.
+
+</td>
+</tr>
+</table>
+
+> **Deployment Notice:** Hosted on Render. The application may take a few moments to initialize after a period of inactivity.
+
+---
+
 
 ---
 
