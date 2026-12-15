@@ -66,8 +66,7 @@ flowchart TD
 
 [![Live Demo](https://img.shields.io/badge/🚀_Live_Demo-Visit_SENTINEL-brightgreen?style=for-the-badge)](https://sentinel-dfdd.onrender.com/)
 
-**🌐 Live Application:**  
-https://sentinel-dfdd.onrender.com/
+
 
 </div>
 
